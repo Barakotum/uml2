@@ -1,0 +1,8 @@
+test_writer
+output.bin
+*.exe
+*.o
+*.obj
+build
+Debug
+Release
